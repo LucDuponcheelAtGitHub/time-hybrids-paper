@@ -5,9 +5,9 @@ Authors: Luc Duponcheel
 -/
 module
 
-public import Papers.TimeHybrids.Defs
+public import Papers.time_hybrids_paper.Defs
 
-import Papers.TimeHybrids.Models
+import Papers.time_hybrids_paper.Models
 
 /-!
 # Main Existence, Non-Collapse, Zero-Absorption, and Order Theorems for Time Hybrids
@@ -28,7 +28,7 @@ and derived-order results for the categorical `Reality` and `OrderedReality` fra
   `derivedTransitionPartialOrder` contains a strictly ordered pair of universe transitions.
 -/
 
-namespace Papers.TimeHybrids
+namespace Papers.time_hybrids_paper
 
 open CategoryTheory
 
@@ -88,4 +88,4 @@ theorem exists_nontrivial_orderedReality :
 
 end
 
-end Papers.TimeHybrids
+end Papers.time_hybrids_paper

@@ -34,7 +34,7 @@ Pointfree categorical formalization of a dynamic reality inspired by Fred Van Oy
   principle.
 -/
 
-namespace Papers.TimeHybrids
+namespace Papers.time_hybrids_paper
 
 open CategoryTheory Opposite
 
@@ -292,4 +292,4 @@ end OrderedReality
 
 end
 
-end Papers.TimeHybrids
+end Papers.time_hybrids_paper

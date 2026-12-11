@@ -67,23 +67,23 @@ status:
     - "Classical.choice"
     - "Quot.sound"
   main_results:
-    - declaration: "Papers.TimeHybrids.action_comm"
-      file: "Papers/TimeHybrids/Defs.lean"
+    - declaration: "Papers.time_hybrids_paper.action_comm"
+      file: "Papers/time_hybrids_paper/Defs.lean"
       sorry_count: 0
-    - declaration: "Papers.TimeHybrids.OrderedReality.derivedTransitionPartialOrder"
-      file: "Papers/TimeHybrids/Defs.lean"
+    - declaration: "Papers.time_hybrids_paper.OrderedReality.derivedTransitionPartialOrder"
+      file: "Papers/time_hybrids_paper/Defs.lean"
       sorry_count: 0
-    - declaration: "Papers.TimeHybrids.exists_reality_with_movement_and_not_immobile"
-      file: "Papers/TimeHybrids/Main.lean"
+    - declaration: "Papers.time_hybrids_paper.exists_reality_with_movement_and_not_immobile"
+      file: "Papers/time_hybrids_paper/Main.lean"
       sorry_count: 0
-    - declaration: "Papers.TimeHybrids.exists_comoving_reality_immobile_at_swap"
-      file: "Papers/TimeHybrids/Main.lean"
+    - declaration: "Papers.time_hybrids_paper.exists_comoving_reality_immobile_at_swap"
+      file: "Papers/time_hybrids_paper/Main.lean"
       sorry_count: 0
-    - declaration: "Papers.TimeHybrids.exists_zero_reality_noEscape_and_nonCollapse"
-      file: "Papers/TimeHybrids/Main.lean"
+    - declaration: "Papers.time_hybrids_paper.exists_zero_reality_noEscape_and_nonCollapse"
+      file: "Papers/time_hybrids_paper/Main.lean"
       sorry_count: 0
-    - declaration: "Papers.TimeHybrids.exists_nontrivial_orderedReality"
-      file: "Papers/TimeHybrids/Main.lean"
+    - declaration: "Papers.time_hybrids_paper.exists_nontrivial_orderedReality"
+      file: "Papers/time_hybrids_paper/Main.lean"
       sorry_count: 0
 
 fidelity:

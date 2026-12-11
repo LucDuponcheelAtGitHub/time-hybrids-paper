@@ -5,7 +5,7 @@ Authors: Luc Duponcheel
 -/
 module
 
-public import Papers.TimeHybrids.Defs
+public import Papers.time_hybrids_paper.Defs
 
 /-!
 # Concrete Models of `TimeHybrids.Reality` and `OrderedReality`
@@ -24,7 +24,7 @@ specifications in `Defs.lean`:
    ordered pair of transitions under `derivedTransitionPartialOrder`.
 -/
 
-namespace Papers.TimeHybrids
+namespace Papers.time_hybrids_paper
 
 open CategoryTheory Opposite
 
@@ -251,4 +251,4 @@ theorem orderedBoolReality_nontrivial :
 
 end
 
-end Papers.TimeHybrids
+end Papers.time_hybrids_paper

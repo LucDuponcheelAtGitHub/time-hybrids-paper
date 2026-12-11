@@ -12,14 +12,14 @@ categorical model of dynamic reality inspired by Fred Van Oystaeyen's *Time Hybr
 
 ## Structure
 
-All modules live under `Papers/TimeHybrids/` in `namespace Papers.TimeHybrids` and use the Lean 4
+All modules live under `Papers/time_hybrids_paper/` in `namespace Papers.time_hybrids_paper` and use the Lean 4
 `module` system:
 
 | Module | Contents |
 |---|---|
-| `Papers/TimeHybrids/Defs.lean` | Profunctor heteromorphisms and hom-action laws (`Het`, `leftAct`, `rightAct`, `leftAct_id`, `leftAct_comp`, `rightAct_id`, `rightAct_comp`, `action_comm`), `ObjectConstrainedFunctor` with `mapTransition`, `Reality` (`IsMovementAt`, `IsImmobileAt`, `IsMovement`, `IsImmobile`, `isImmobileAt_iff`, `ThereIsNoEscapeFromZeroTransition`), and `OrderedReality` (`derivedTransitionPartialOrder`). |
-| `Papers/TimeHybrids/Models.lean` | Four concrete non-degenerate models: `staticSpaceReality` (moving matter in static space), `coMovingReality` (co-moving space and matter), `zeroReality` (pointed types `PSet` with strict morphisms `PMor` and `Option Bool` satisfying `ThereIsNoEscapeFromZeroTransition`), and `orderedBoolReality` (`OrderedReality` with strictly ordered transitions). |
-| `Papers/TimeHybrids/Main.lean` | Main unconditional existence, non-collapse, co-moving invariance, zero-absorption, and ordered-reality theorems (`exists_reality_with_movement_and_not_immobile`, `exists_comoving_reality_immobile_at_swap`, `exists_zero_reality_noEscape_and_nonCollapse`, `exists_nontrivial_orderedReality`). |
+| `Papers/time_hybrids_paper/Defs.lean` | Profunctor heteromorphisms and hom-action laws (`Het`, `leftAct`, `rightAct`, `leftAct_id`, `leftAct_comp`, `rightAct_id`, `rightAct_comp`, `action_comm`), `ObjectConstrainedFunctor` with `mapTransition`, `Reality` (`IsMovementAt`, `IsImmobileAt`, `IsMovement`, `IsImmobile`, `isImmobileAt_iff`, `ThereIsNoEscapeFromZeroTransition`), and `OrderedReality` (`derivedTransitionPartialOrder`). |
+| `Papers/time_hybrids_paper/Models.lean` | Four concrete non-degenerate models: `staticSpaceReality` (moving matter in static space), `coMovingReality` (co-moving space and matter), `zeroReality` (pointed types `PSet` with strict morphisms `PMor` and `Option Bool` satisfying `ThereIsNoEscapeFromZeroTransition`), and `orderedBoolReality` (`OrderedReality` with strictly ordered transitions). |
+| `Papers/time_hybrids_paper/Main.lean` | Main unconditional existence, non-collapse, co-moving invariance, zero-absorption, and ordered-reality theorems (`exists_reality_with_movement_and_not_immobile`, `exists_comoving_reality_immobile_at_swap`, `exists_zero_reality_noEscape_and_nonCollapse`, `exists_nontrivial_orderedReality`). |
 
 ## Formalization Notes
 
