@@ -6,7 +6,7 @@ categorical model of dynamic reality inspired by Fred Van Oystaeyen's *Time Hybr
 ## Source & Attribution
 
 - **Author:** Luc Duponcheel (2026)
-- **Companion literate Cubical Agda repository:** <https://github.com/LucDuponcheelAtGitHub/utrecht_2026_10_26>
+- **Companion repository:** <https://github.com/LucDuponcheelAtGitHub/time-hybrids-paper>
 - **License:** Apache-2.0
 
 ## Structure
