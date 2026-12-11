@@ -1,7 +1,8 @@
 # Time Hybrids: A Profunctorial Formalization of Reality, Movement, Zero Absorption, and Order
 
 Standalone Formal Papers Lean 4 package (`leanprover/lean4:v4.36.0`) formalizing a pointfree
-categorical model of dynamic reality inspired by Fred Van Oystaeyen's *Time Hybrids* book.
+categorical model of dynamic reality inspired by Fred Van Oystaeyen's *Time Hybrids* book
+<https://novapublishers.com/shop/time-hybrids-a-new-generic-theory-of-reality/>.
 
 ## Source & Attribution
 
